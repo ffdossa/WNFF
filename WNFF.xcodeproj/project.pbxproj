@@ -6,17 +6,35 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		AB60DC8A2EE733B9007AD71D /* WNFFApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB60DC892EE733B9007AD71D /* WNFFApp.swift */; };
+		AB60DC8C2EE733B9007AD71D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB60DC8B2EE733B9007AD71D /* ContentView.swift */; };
+		AB60DC8E2EE733BD007AD71D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AB60DC8D2EE733BD007AD71D /* Assets.xcassets */; };
+		AB60DC9B2EE734C3007AD71D /* WeatherService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB60DC9A2EE734C2007AD71D /* WeatherService.swift */; };
+		AB60DC9D2EE7350B007AD71D /* StorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB60DC9C2EE734F9007AD71D /* StorageService.swift */; };
+		AB60DC9F2EE73518007AD71D /* Note.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB60DC9E2EE73515007AD71D /* Note.swift */; };
+		AB60DCA12EE73543007AD71D /* NoteListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB60DCA02EE7353B007AD71D /* NoteListViewModel.swift */; };
+		AB60DCA32EE7355D007AD71D /* AddNoteViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB60DCA22EE73555007AD71D /* AddNoteViewModel.swift */; };
+		AB60DCA52EE73571007AD71D /* NoteListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB60DCA42EE7356B007AD71D /* NoteListView.swift */; };
+		AB60DCA72EE7357D007AD71D /* AddNoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB60DCA62EE73573007AD71D /* AddNoteView.swift */; };
+		AB60DCA92EE73595007AD71D /* NoteDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB60DCA82EE7357F007AD71D /* NoteDetailView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		AB60DC862EE733B9007AD71D /* WNFF.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WNFF.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AB60DC892EE733B9007AD71D /* WNFFApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WNFFApp.swift; sourceTree = "<group>"; };
+		AB60DC8B2EE733B9007AD71D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AB60DC8D2EE733BD007AD71D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AB60DC952EE7344B007AD71D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		AB60DC9A2EE734C2007AD71D /* WeatherService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherService.swift; sourceTree = "<group>"; };
+		AB60DC9C2EE734F9007AD71D /* StorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageService.swift; sourceTree = "<group>"; };
+		AB60DC9E2EE73515007AD71D /* Note.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Note.swift; sourceTree = "<group>"; };
+		AB60DCA02EE7353B007AD71D /* NoteListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteListViewModel.swift; sourceTree = "<group>"; };
+		AB60DCA22EE73555007AD71D /* AddNoteViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddNoteViewModel.swift; sourceTree = "<group>"; };
+		AB60DCA42EE7356B007AD71D /* NoteListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteListView.swift; sourceTree = "<group>"; };
+		AB60DCA62EE73573007AD71D /* AddNoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddNoteView.swift; sourceTree = "<group>"; };
+		AB60DCA82EE7357F007AD71D /* NoteDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteDetailView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		AB60DC882EE733B9007AD71D /* WNFF */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = WNFF;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		AB60DC832EE733B9007AD71D /* Frameworks */ = {
@@ -32,7 +50,7 @@
 		AB60DC7D2EE733B9007AD71D = {
 			isa = PBXGroup;
 			children = (
-				AB60DC882EE733B9007AD71D /* WNFF */,
+				AB60DC942EE73427007AD71D /* WNFF */,
 				AB60DC872EE733B9007AD71D /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +61,57 @@
 				AB60DC862EE733B9007AD71D /* WNFF.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		AB60DC942EE73427007AD71D /* WNFF */ = {
+			isa = PBXGroup;
+			children = (
+				AB60DC992EE734A8007AD71D /* Service */,
+				AB60DC962EE73492007AD71D /* Model */,
+				AB60DC982EE7349D007AD71D /* ViewModel */,
+				AB60DC972EE7349A007AD71D /* View */,
+				AB60DC8D2EE733BD007AD71D /* Assets.xcassets */,
+				AB60DC8B2EE733B9007AD71D /* ContentView.swift */,
+				AB60DC892EE733B9007AD71D /* WNFFApp.swift */,
+				AB60DC952EE7344B007AD71D /* Info.plist */,
+			);
+			path = WNFF;
+			sourceTree = "<group>";
+		};
+		AB60DC962EE73492007AD71D /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				AB60DC9E2EE73515007AD71D /* Note.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		AB60DC972EE7349A007AD71D /* View */ = {
+			isa = PBXGroup;
+			children = (
+				AB60DCA42EE7356B007AD71D /* NoteListView.swift */,
+				AB60DCA62EE73573007AD71D /* AddNoteView.swift */,
+				AB60DCA82EE7357F007AD71D /* NoteDetailView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		AB60DC982EE7349D007AD71D /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				AB60DCA02EE7353B007AD71D /* NoteListViewModel.swift */,
+				AB60DCA22EE73555007AD71D /* AddNoteViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		AB60DC992EE734A8007AD71D /* Service */ = {
+			isa = PBXGroup;
+			children = (
+				AB60DC9A2EE734C2007AD71D /* WeatherService.swift */,
+				AB60DC9C2EE734F9007AD71D /* StorageService.swift */,
+			);
+			path = Service;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +128,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				AB60DC882EE733B9007AD71D /* WNFF */,
 			);
 			name = WNFF;
 			packageProductDependencies = (
@@ -109,6 +175,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AB60DC8E2EE733BD007AD71D /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +186,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AB60DCA32EE7355D007AD71D /* AddNoteViewModel.swift in Sources */,
+				AB60DCA92EE73595007AD71D /* NoteDetailView.swift in Sources */,
+				AB60DC9F2EE73518007AD71D /* Note.swift in Sources */,
+				AB60DCA52EE73571007AD71D /* NoteListView.swift in Sources */,
+				AB60DC8C2EE733B9007AD71D /* ContentView.swift in Sources */,
+				AB60DCA12EE73543007AD71D /* NoteListViewModel.swift in Sources */,
+				AB60DC9D2EE7350B007AD71D /* StorageService.swift in Sources */,
+				AB60DCA72EE7357D007AD71D /* AddNoteView.swift in Sources */,
+				AB60DC9B2EE734C3007AD71D /* WeatherService.swift in Sources */,
+				AB60DC8A2EE733B9007AD71D /* WNFFApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

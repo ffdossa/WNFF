@@ -1,0 +1,3 @@
+{
+	"NSLocationWhenInUseUsageDescription" = "We need your location to determine the weather at the place where the note was created.";
+}
